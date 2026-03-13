@@ -1,0 +1,59 @@
+# Maven build directory
+/target/
+
+# Maven wrapper (optional)
+.mvn/
+mvnw
+mvnw.cmd
+
+# IntelliJ IDEA
+.idea/
+*.iml
+out/
+
+# VS Code
+.vscode/
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Java compiled files
+*.class
+
+# Backup / temp files
+*.swp
+*.swo
+*~
+*.tmp
+
+# JARs (if built outside target)
+*.jar
+
+# Maven generated reports
+surefire-reports/
+failsafe-reports/
+
+# Maven generated metadata
+pom.properties
+*.lst
+
+# Annotation processor output
+generated/
+generated-sources/
+generated-test-sources/
+
+# JVM crash logs
+hs_err_pid*
+replay_pid*
+
+# Environment files
+.env
